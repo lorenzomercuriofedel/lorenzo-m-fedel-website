@@ -17,7 +17,7 @@ const companyMetadata = {
   alternates: { canonical: '/' },
   openGraph: {
     title: SITE_TITLE,
-    siteName: 'Emme-Effe Services',
+    siteName: SITE_TITLE,
     type: 'website', locale: 'it_IT', url: '/',
   },
 };

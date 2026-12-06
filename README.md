@@ -1,4 +1,4 @@
-# Emme-Effe Services
+# Lorenzo Mercurio Fedel
 
 Sito aziendale Next.js in italiano, inglese e tedesco. La lingua è selezionata tramite `?lang=en` o `?lang=de`.
 
