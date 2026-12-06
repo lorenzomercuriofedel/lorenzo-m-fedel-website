@@ -1,0 +1,80 @@
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  overflow-wrap: anywhere;
+}
+
+.terrain {
+  aspect-ratio: 1.65;
+}
+
+.services {
+  padding-block: 0 clamp(40px, 6vw, 72px);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: clamp(18px, 2.5vw, 30px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ink);
+  background: #fff;
+}
+
+.card p,
+.card small {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.card small {
+  display: block;
+  margin-top: 12px;
+}
+
+.contact {
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: 28px;
+}
+
+.contactContent,
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px 24px;
+}
+
+.contactContent {
+  justify-content: space-between;
+}
+
+.contactContent h2 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.links {
+  font-style: normal;
+}
+
+.links a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
