@@ -78,6 +78,16 @@
   overflow-wrap: anywhere;
 }
 
+.whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.whatsapp svg {
+  flex: none;
+}
+
 @media (max-width: 760px) {
   .cards {
     grid-template-columns: 1fr;
