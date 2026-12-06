@@ -1,6 +1,11 @@
-.hero h1 {
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
-  overflow-wrap: anywhere;
+.hero > :first-child {
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.hero > :first-child h1 {
+  font-size: min(4.5rem, 9.5cqi);
+  white-space: nowrap;
 }
 
 .terrain {
