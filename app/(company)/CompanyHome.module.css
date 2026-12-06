@@ -69,6 +69,7 @@
 }
 
 .links {
+  align-items: center;
   font-style: normal;
 }
 
@@ -78,14 +79,28 @@
   overflow-wrap: anywhere;
 }
 
-.whatsapp {
+.links .socialLink {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
 }
 
-.whatsapp svg {
+.socialLink img {
   flex: none;
+  object-fit: contain;
+}
+
+.links .socialLink:hover span {
+  text-decoration: underline;
+}
+
+.links .socialLink:focus-visible {
+  outline-offset: 3px;
 }
 
 @media (max-width: 760px) {
