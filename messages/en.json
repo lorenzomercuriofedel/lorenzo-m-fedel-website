@@ -8,6 +8,7 @@
     "map": "Map"
   },
   "company": {
+    "professionalTitle": "Professional in real estate consulting and data processing",
     "realEstate": "Real estate consulting",
     "geospatialData": "Geospatial data processing",
     "dataEntry": "Data entry",

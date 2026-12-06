@@ -14,8 +14,9 @@ export default async function CompanyPage() {
       <main id="contenuto">
         <section className={`hero wrap ${styles.hero}`}>
           <div className="hero-copy">
+            <p className="eyebrow">Baselga di Piné · Trentino</p>
             <h1>Lorenzo Mercurio Fedel</h1>
-            <p className="intro">Baselga di Piné · Trentino</p>
+            <p className="intro">{t('professionalTitle')}</p>
           </div>
           <div className={`terrain ${styles.terrain}`}>
             <img src="/company/territorio.svg?v=20260915-palette" alt="" width="600" height="650" />
