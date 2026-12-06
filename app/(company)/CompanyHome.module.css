@@ -12,6 +12,13 @@
   aspect-ratio: 1.65;
 }
 
+.terrain > .cadastralMap {
+  position: absolute;
+  inset: 0;
+  object-position: left center;
+  clip-path: polygon(0 0, 72% 0, 36% 100%, 0 100%);
+}
+
 .services {
   padding-block: 0 clamp(40px, 6vw, 72px);
 }

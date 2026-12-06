@@ -20,6 +20,7 @@ export default async function CompanyPage() {
           </div>
           <div className={`terrain ${styles.terrain}`}>
             <img src="/company/territorio.svg?v=20260915-palette" alt="" width="600" height="650" />
+            <img className={styles.cadastralMap} src="/company/mappa-catastale.png" alt="" width="988" height="648" />
           </div>
         </section>
 
