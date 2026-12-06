@@ -48,7 +48,7 @@ export default function Navbar() {
       <nav id="site-navigation" aria-label={t('navigation')} onClick={(event) => { if (event.target.closest('a')) setMobileOpen(false); }}
         className={`${styles.navigation} ${mobileOpen ? styles.open : ''}`}>
         <a href={`${home}#ambiti`}>{t('services')}</a>
-        <a href="#contatti" className={styles.contact}>{t('contacts')}</a>
+        <a href={`${home}#contatti`} className={styles.contact}>{t('contacts')}</a>
         <LanguageSwitcher />
       </nav>
     </header>

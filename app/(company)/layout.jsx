@@ -28,7 +28,7 @@ export async function generateMetadata() {
   const locale = await getLocale();
   const t = await getTranslations('company');
   const languages = { it: '/', en: '/?lang=en', de: '/?lang=de', 'x-default': '/' };
-  const description = t('intro');
+  const description = [t('realEstate'), t('geospatialData'), t('dataEntry')].join(' · ');
   return { ...companyMetadata, description, alternates: { canonical: languages[locale], languages },
     openGraph: { ...companyMetadata.openGraph, description, locale: { it: 'it_IT', en: 'en_US', de: 'de_DE' }[locale], url: languages[locale] } };
 }
