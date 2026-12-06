@@ -11,6 +11,10 @@
     "realEstate": "Immobilienberatung",
     "geospatialData": "Geodatenverarbeitung",
     "dataEntry": "Datenerfassung",
-    "noBrokerage": "Keine direkte Vermittlungstätigkeit (eine etwaige Vermittlung übernimmt MondoCasa iAd)."
+    "noBrokerage": "Keine direkte Vermittlungstätigkeit (eine etwaige Vermittlung übernimmt MondoCasa iAd).",
+    "skip": "Zum Inhalt springen",
+    "realEstateDetails": "Beratung zu Immobilien und Grundstücken.",
+    "geospatialDetails": "Aufbereitung und Darstellung von Geodaten.",
+    "dataEntryDetails": "Erfassung und Digitalisierung von Daten."
   }
 }

@@ -11,6 +11,10 @@
     "realEstate": "Consulenza immobiliare",
     "geospatialData": "Elaborazione dati geospaziali",
     "dataEntry": "Data entry",
-    "noBrokerage": "Senza attività di mediazione diretta (eventuali mediazioni a cura di MondoCasa iAd)."
+    "noBrokerage": "Senza attività di mediazione diretta (eventuali mediazioni a cura di MondoCasa iAd).",
+    "skip": "Vai al contenuto",
+    "realEstateDetails": "Consulenza su immobili e terreni.",
+    "geospatialDetails": "Organizzazione e rappresentazione di dati territoriali.",
+    "dataEntryDetails": "Inserimento e digitalizzazione di dati."
   }
 }

@@ -11,6 +11,10 @@
     "realEstate": "Real estate consulting",
     "geospatialData": "Geospatial data processing",
     "dataEntry": "Data entry",
-    "noBrokerage": "No direct brokerage services (any brokerage is handled by MondoCasa iAd)."
+    "noBrokerage": "No direct brokerage services (any brokerage is handled by MondoCasa iAd).",
+    "skip": "Skip to content",
+    "realEstateDetails": "Advice on property and land.",
+    "geospatialDetails": "Organising and presenting geographic data.",
+    "dataEntryDetails": "Data entry and digitisation."
   }
 }
