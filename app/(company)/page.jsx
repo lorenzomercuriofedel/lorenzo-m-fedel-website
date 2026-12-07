@@ -50,6 +50,7 @@ export default async function CompanyPage() {
           <p>{t('aboutToday')}</p>
           <p>{t('aboutGeospatial')}</p>
           <p>{t('aboutApproach')}</p>
+          <p>{t('aboutFocus')}</p>
         </section>
 
         <section id="contatti" className={styles.contact} aria-label={nav('contacts')}>
