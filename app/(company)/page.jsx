@@ -51,6 +51,26 @@ export default async function CompanyPage() {
           <p>{t('aboutGeospatial')}</p>
           <p>{t('aboutApproach')}</p>
           <p>{t('aboutFocus')}</p>
+          <div className={styles.hobbies}>
+            <h3>{t('hobbiesTitle')}</h3>
+            <p>{t.rich('hobbiesMeteo', {
+              link: (name) => <a href="https://meteopine.it/">{name}</a>,
+            })}</p>
+          </div>
+        </section>
+
+        <section id="novita" className={`wrap ${styles.news}`} aria-labelledby="news-title">
+          <h2 id="news-title">{t('newsTitle')}</h2>
+          <article className={styles.newsArticle}>
+            <div>
+              <h3>{t('newsBazarTitle')}</h3>
+              <p>{t('newsBazarSpace')}</p>
+            </div>
+            <a className={styles.announcement} href="/company/annuncio-ex-bazar-fedel.png">
+              <img src="/company/annuncio-ex-bazar-fedel-preview.webp" alt="" width="560" height="794" loading="lazy" />
+              <span>{t('newsBazarEnlarge')}</span>
+            </a>
+          </article>
         </section>
 
         <section id="contatti" className={styles.contact} aria-label={nav('contacts')}>

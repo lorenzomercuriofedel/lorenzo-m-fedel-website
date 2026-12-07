@@ -20,6 +20,7 @@
 }
 
 .about,
+.news,
 .services {
   padding-block: 0 clamp(40px, 6vw, 72px);
 }
@@ -32,6 +33,41 @@
 
 .about p + p {
   margin-top: 12px;
+}
+
+.hobbies {
+  margin-top: 28px;
+}
+
+.hobbies a {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.newsArticle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 280px);
+  gap: 24px;
+}
+
+.newsArticle p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.announcement {
+  display: grid;
+  gap: 8px;
+  max-width: 280px;
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.announcement img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
 }
 
 .cards {
@@ -117,6 +153,7 @@
 }
 
 @media (max-width: 760px) {
+  .newsArticle,
   .cards {
     grid-template-columns: 1fr;
   }
