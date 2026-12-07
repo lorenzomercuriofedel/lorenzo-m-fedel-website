@@ -8,6 +8,9 @@
     "map": "Map"
   },
   "company": {
+    "aboutTitle": "About me",
+    "aboutBackground": "I worked in IT for seven years while pursuing a lifelong interest in the environment and local landscapes. Over time, I came to see real estate as the field where I could combine those interests with the skills I had developed in IT.",
+    "aboutToday": "I currently work with MondoCasa iAd while pursuing my goal of becoming a real estate agent. At this stage, I support the team, which handles brokerage activities.",
     "professionalTitle": "Professional in real estate consulting and geospatial data processing",
     "realEstate": "Real estate consulting",
     "geospatialData": "Geospatial data processing",

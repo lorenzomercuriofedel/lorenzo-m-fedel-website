@@ -24,6 +24,12 @@ export default async function CompanyPage() {
           </div>
         </section>
 
+        <section id="chi-sono" className={`wrap ${styles.about}`} aria-labelledby="about-title">
+          <h2 id="about-title">{t('aboutTitle')}</h2>
+          <p>{t('aboutBackground')}</p>
+          <p>{t('aboutToday')}</p>
+        </section>
+
         <section id="ambiti" className={`wrap ${styles.services}`} aria-labelledby="services-title">
           <h2 id="services-title">{nav('services')}</h2>
           <div className={styles.cards}>

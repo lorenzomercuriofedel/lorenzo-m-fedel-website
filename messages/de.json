@@ -8,6 +8,9 @@
     "map": "Karte"
   },
   "company": {
+    "aboutTitle": "Über mich",
+    "aboutBackground": "Ich habe sieben Jahre in der IT-Branche gearbeitet und mich daneben schon immer für Umwelt und Landschaft interessiert. Mit der Zeit wurde mir klar, dass ich diese Interessen in der Immobilienbranche mit meinen IT-Kenntnissen verbinden kann.",
+    "aboutToday": "Heute arbeite ich mit MondoCasa iAd zusammen und verfolge mein Ziel, Immobilienmakler zu werden. Derzeit unterstütze ich das Team, das die Vermittlungstätigkeiten übernimmt.",
     "professionalTitle": "Fachmann für Immobilienberatung und Geodatenverarbeitung",
     "realEstate": "Immobilienberatung",
     "geospatialData": "Geodatenverarbeitung",

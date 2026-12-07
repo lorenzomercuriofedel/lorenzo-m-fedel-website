@@ -8,6 +8,9 @@
     "map": "Mappa"
   },
   "company": {
+    "aboutTitle": "Chi sono",
+    "aboutBackground": "Ho lavorato per sette anni nel settore informatico, coltivando da sempre, in parallelo, la mia passione per l’ambiente e il territorio. Col tempo ho capito che l’immobiliare era il settore in cui potevo unire questi interessi alle competenze maturate nell’IT.",
+    "aboutToday": "Oggi collaboro con MondoCasa iAd mentre proseguo il percorso per diventare agente immobiliare. In questa fase affianco il team, che si occupa delle attività di mediazione.",
     "professionalTitle": "Professionista in consulenza immobiliare ed elaborazione dati geospaziali",
     "realEstate": "Consulenza immobiliare",
     "geospatialData": "Elaborazione dati geospaziali",
