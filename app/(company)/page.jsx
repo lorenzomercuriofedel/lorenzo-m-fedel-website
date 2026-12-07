@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import Footer from '@/src/components/layout/Footer';
 import Navbar from '@/src/components/layout/Navbar';
+import AnnouncementGallery from './AnnouncementGallery';
 import styles from './CompanyHome.module.css';
 
 export default async function CompanyPage() {
@@ -66,10 +67,11 @@ export default async function CompanyPage() {
               <h3>{t('newsBazarTitle')}</h3>
               <p>{t('newsBazarSpace')}</p>
             </div>
-            <a className={styles.announcement} href="/company/annuncio-ex-bazar-fedel.png">
-              <img src="/company/annuncio-ex-bazar-fedel-preview.webp" alt="" width="560" height="794" loading="lazy" />
-              <span>{t('newsBazarEnlarge')}</span>
-            </a>
+            <AnnouncementGallery
+              title={t('newsBazarTitle')}
+              enlargeLabel={t('newsBazarEnlarge')}
+              closeLabel={t('newsBazarClose')}
+            />
           </article>
         </section>
 
