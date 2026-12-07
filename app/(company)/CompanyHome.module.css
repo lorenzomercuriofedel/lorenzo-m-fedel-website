@@ -56,6 +56,10 @@
   line-height: 1.65;
 }
 
+.newsArticle p + p {
+  margin-top: 12px;
+}
+
 .announcement {
   display: grid;
   gap: 8px;

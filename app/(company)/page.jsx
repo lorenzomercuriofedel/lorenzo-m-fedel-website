@@ -65,6 +65,7 @@ export default async function CompanyPage() {
           <article className={styles.newsArticle}>
             <div>
               <h3>{t('newsBazarTitle')}</h3>
+              <p>{t('newsBazarSearch')}</p>
               <p>{t('newsBazarSpace')}</p>
             </div>
             <AnnouncementGallery
