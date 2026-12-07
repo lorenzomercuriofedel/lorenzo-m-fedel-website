@@ -15,7 +15,7 @@
   line-height: normal;
 }
 .logoLink { min-width: 0; }
-.logoLink img { display: block; width: 210px; max-width: 100%; height: auto; }
+.logoLink img { display: block; width: 104px; max-width: 100%; height: auto; }
 .header a:hover { color: #4c782b; }
 .header a:focus-visible { outline: 3px solid #7ac143; outline-offset: 6px; }
 

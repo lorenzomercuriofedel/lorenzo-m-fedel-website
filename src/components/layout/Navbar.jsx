@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <header className={styles.header}>
       <a href={home} className={styles.logoLink}>
-        <img src="/company/emme_effe__logouff.png?v=lmf-transparente" width="1194" height="631"
+        <img src="/company/lmf.png" width="630" height="387"
           alt="Lorenzo Mercurio Fedel" />
       </a>
       <LanguageSwitcher />

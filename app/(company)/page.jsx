@@ -52,10 +52,6 @@ export default async function CompanyPage() {
                 <img src="/company/whatsapp-glyph.svg" alt="" width="24" height="24" />
                 <span>WhatsApp</span>
               </a>
-              <a className={styles.socialLink} href="https://www.linkedin.com/in/lorenzomercuriofedel/">
-                <img src="/company/linkedin-in.png" alt="" width="28" height="24" />
-                <span>LinkedIn</span>
-              </a>
             </address>
           </div>
         </section>
