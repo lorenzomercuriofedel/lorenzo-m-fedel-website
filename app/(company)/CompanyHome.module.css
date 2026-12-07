@@ -114,4 +114,10 @@
   .cards {
     grid-template-columns: 1fr;
   }
+
+  .contactContent,
+  .links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
