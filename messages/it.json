@@ -9,8 +9,11 @@
   },
   "company": {
     "aboutTitle": "Chi sono",
-    "aboutBackground": "Ho lavorato per sette anni nel settore informatico, coltivando da sempre, in parallelo, la mia passione per l’ambiente e il territorio. Col tempo ho capito che l’immobiliare era il settore in cui potevo unire questi interessi alle competenze maturate nell’IT.",
-    "aboutToday": "Oggi collaboro con MondoCasa iAd mentre proseguo il percorso per diventare agente immobiliare. In questa fase affianco il team, che si occupa delle attività di mediazione.",
+    "aboutOrigins": "Vivo e sono originario dell’Altopiano di Piné, in Trentino, un territorio al quale sono profondamente legato e che ha contribuito a sviluppare la mia passione per la natura, la montagna, la geografia e la conoscenza del territorio.",
+    "aboutCareer": "Dopo sette anni di esperienza professionale nel settore informatico, ho scelto di intraprendere un nuovo percorso, trasformando interessi e passioni coltivati da tempo in una prospettiva professionale.",
+    "aboutToday": "Oggi collaboro con MondoCasa, realtà immobiliare radicata sul territorio trentino, e faccio parte del network internazionale iad. Questo percorso mi permette di beneficiare sia dell’esperienza e della conoscenza del mercato locale di un team consolidato, sia delle opportunità di formazione, crescita professionale, innovazione digitale e collaborazione offerte da una rete immobiliare internazionale. Nel frattempo, affianco il team nelle attività di supporto, proseguendo il percorso per diventare agente immobiliare.",
+    "aboutGeospatial": "Mi occupo inoltre di elaborazione di dati geospaziali, cartografia digitale e analisi territoriale, con particolare interesse per la documentazione catastale.",
+    "aboutApproach": "Credo nel valore della conoscenza del territorio e nell’integrazione tra competenze tecnologiche e immobiliari, attraverso un approccio concreto, analitico e attento alle persone.",
     "professionalTitle": "Professionista in consulenza immobiliare ed elaborazione dati geospaziali",
     "realEstate": "Consulenza immobiliare",
     "geospatialData": "Elaborazione dati geospaziali",

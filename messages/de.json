@@ -9,8 +9,11 @@
   },
   "company": {
     "aboutTitle": "Über mich",
-    "aboutBackground": "Ich habe sieben Jahre in der IT-Branche gearbeitet und mich daneben schon immer für Umwelt und Landschaft interessiert. Mit der Zeit wurde mir klar, dass ich diese Interessen in der Immobilienbranche mit meinen IT-Kenntnissen verbinden kann.",
-    "aboutToday": "Heute arbeite ich mit MondoCasa iAd zusammen und verfolge mein Ziel, Immobilienmakler zu werden. Derzeit unterstütze ich das Team, das die Vermittlungstätigkeiten übernimmt.",
+    "aboutOrigins": "Ich stamme von der Hochebene von Piné im Trentino und lebe dort. Mit dieser Region bin ich tief verbunden. Sie hat meine Leidenschaft für die Natur, die Berge, die Geografie und das Verständnis der Landschaft geprägt.",
+    "aboutCareer": "Nach sieben Jahren Berufserfahrung in der IT-Branche habe ich mich beruflich neu orientiert und meine langjährigen Interessen und Leidenschaften zur Grundlage meines neuen Berufswegs gemacht.",
+    "aboutToday": "Heute arbeite ich mit MondoCasa zusammen, einem im Trentino verwurzelten Immobilienunternehmen, und bin Teil des internationalen iad-Netzwerks. So profitiere ich von der Erfahrung und der lokalen Marktkenntnis eines eingespielten Teams sowie von den Möglichkeiten zur Weiterbildung, beruflichen Entwicklung, digitalen Innovation und Zusammenarbeit in einem internationalen Immobiliennetzwerk. Ich unterstütze das Team und verfolge zugleich mein Ziel, Immobilienmakler zu werden.",
+    "aboutGeospatial": "Außerdem beschäftige ich mich mit der Verarbeitung von Geodaten, digitaler Kartografie und räumlicher Analyse. Mein besonderes Interesse gilt Katasterunterlagen.",
+    "aboutApproach": "Ich glaube an den Wert fundierter Ortskenntnisse und daran, technologische Kompetenz mit Immobilienfachwissen zu verbinden. Dabei arbeite ich praxisnah und analytisch und behalte die Menschen im Blick.",
     "professionalTitle": "Fachmann für Immobilienberatung und Geodatenverarbeitung",
     "realEstate": "Immobilienberatung",
     "geospatialData": "Geodatenverarbeitung",

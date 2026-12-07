@@ -9,10 +9,10 @@ const companyMetadata = {
   title: SITE_TITLE,
   icons: {
     icon: [
-      { url: '/favicon.ico?v=2', sizes: '16x16 32x32 48x48' },
-      { url: '/icon.png?v=2', type: 'image/png', sizes: '192x192' },
+      { url: '/favicon.ico?v=3', sizes: '16x16 32x32 48x48' },
+      { url: '/icon.png?v=3', type: 'image/png', sizes: '192x192' },
     ],
-    apple: { url: '/apple-icon.png?v=2', sizes: '180x180' },
+    apple: { url: '/apple-icon.png?v=3', sizes: '180x180' },
   },
   alternates: { canonical: '/' },
   openGraph: {
