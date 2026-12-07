@@ -24,15 +24,6 @@ export default async function CompanyPage() {
           </div>
         </section>
 
-        <section id="chi-sono" className={`wrap ${styles.about}`} aria-labelledby="about-title">
-          <h2 id="about-title">{t('aboutTitle')}</h2>
-          <p>{t('aboutOrigins')}</p>
-          <p>{t('aboutCareer')}</p>
-          <p>{t('aboutToday')}</p>
-          <p>{t('aboutGeospatial')}</p>
-          <p>{t('aboutApproach')}</p>
-        </section>
-
         <section id="ambiti" className={`wrap ${styles.services}`} aria-labelledby="services-title">
           <h2 id="services-title">{nav('services')}</h2>
           <div className={styles.cards}>
@@ -52,9 +43,17 @@ export default async function CompanyPage() {
           </div>
         </section>
 
-        <section id="contatti" className={styles.contact} aria-labelledby="contact-title">
+        <section id="chi-sono" className={`wrap ${styles.about}`} aria-labelledby="about-title">
+          <h2 id="about-title">{t('aboutTitle')}</h2>
+          <p>{t('aboutOrigins')}</p>
+          <p>{t('aboutCareer')}</p>
+          <p>{t('aboutToday')}</p>
+          <p>{t('aboutGeospatial')}</p>
+          <p>{t('aboutApproach')}</p>
+        </section>
+
+        <section id="contatti" className={styles.contact} aria-label={nav('contacts')}>
           <div className={`wrap ${styles.contactContent}`}>
-            <h2 id="contact-title">{nav('contacts')}</h2>
             <address className={styles.links}>
               <a href="mailto:info@lorenzo-fedel.it">info@lorenzo-fedel.it</a>
               <a className={styles.socialLink} href="https://wa.me/393484605688">
