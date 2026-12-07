@@ -16,6 +16,8 @@
 }
 .logoLink { min-width: 0; }
 .logoLink img { display: block; width: 104px; max-width: 100%; height: auto; }
+.actions { display: flex; align-items: center; gap: 8px; }
+.contactLink { padding: 8px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .header a:hover { color: #3c6221; }
 .header a:focus-visible { outline: 3px solid #4c782b; outline-offset: 6px; }
 

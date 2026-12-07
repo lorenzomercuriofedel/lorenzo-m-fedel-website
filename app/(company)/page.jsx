@@ -80,7 +80,7 @@ export default async function CompanyPage() {
             <address className={styles.links}>
               <a className={styles.socialLink} href="https://wa.me/393484605688">
                 <img src="/company/whatsapp-glyph.svg" alt="" width="24" height="24" />
-                <span>WhatsApp</span>
+                <span>{t('contactWhatsApp')}</span>
               </a>
             </address>
           </div>
