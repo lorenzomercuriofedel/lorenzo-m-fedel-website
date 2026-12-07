@@ -19,7 +19,7 @@ Il pulsante di richiesta consulenza apre un popup con i contatti email e WhatsAp
 
 ## Dominio
 
-Collegare `lorenzo-fedel.it` e `www.lorenzo-fedel.it` allo stesso deployment.
+Collegare `lorenzo-fedel.it` al progetto Vercel.
 Impostare `NEXT_PUBLIC_SITE_URL=https://lorenzo-fedel.it` in produzione.
 Il sito necessita di un runtime Next.js.
 
