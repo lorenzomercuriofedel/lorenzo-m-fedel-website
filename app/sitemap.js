@@ -1,6 +1,6 @@
 export const dynamic = 'force-dynamic';
 
-const PROD_URL = 'https://emmeeffeservices.it';
+const PROD_URL = 'https://lorenzo-fedel.it';
 
 const baseUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||

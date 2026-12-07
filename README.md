@@ -19,8 +19,8 @@ Il pulsante di richiesta consulenza apre un popup con i contatti email e WhatsAp
 
 ## Dominio
 
-Collegare `emmeeffeservices.it` e `www.emmeeffeservices.it` allo stesso deployment.
-Impostare `NEXT_PUBLIC_SITE_URL=https://emmeeffeservices.it` in produzione.
+Collegare `lorenzo-fedel.it` e `www.lorenzo-fedel.it` allo stesso deployment.
+Impostare `NEXT_PUBLIC_SITE_URL=https://lorenzo-fedel.it` in produzione.
 Il sito necessita di un runtime Next.js.
 
 L’area meteo è stata rimossa: il relativo sito è gestito separatamente su meteopine.it.

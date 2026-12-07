@@ -5,7 +5,7 @@ import { getLocale, getMessages, getTranslations } from 'next-intl/server';
 import { NextIntlClientProvider } from 'next-intl';
 
 const companyMetadata = {
-  metadataBase: new URL('https://emmeeffeservices.it'),
+  metadataBase: new URL('https://lorenzo-fedel.it'),
   title: SITE_TITLE,
   icons: {
     icon: [

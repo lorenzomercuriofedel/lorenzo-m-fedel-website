@@ -8,8 +8,8 @@ const nextConfig = {
     return [
       {
         source: '/:path*',
-        has: [{ type: 'host', value: 'www.emmeeffeservices.it' }],
-        destination: 'https://emmeeffeservices.it/:path*',
+        has: [{ type: 'host', value: 'www.lorenzo-fedel.it' }],
+        destination: 'https://lorenzo-fedel.it/:path*',
         permanent: true,
       },
     ];

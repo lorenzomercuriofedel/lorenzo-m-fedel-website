@@ -47,7 +47,7 @@ export default async function CompanyPage() {
           <div className={`wrap ${styles.contactContent}`}>
             <h2 id="contact-title">{nav('contacts')}</h2>
             <address className={styles.links}>
-              <a href="mailto:info@emmeeffeservices.it">info@emmeeffeservices.it</a>
+              <a href="mailto:info@lorenzo-fedel.it">info@lorenzo-fedel.it</a>
               <a className={styles.socialLink} href="https://wa.me/393484605688">
                 <img src="/company/whatsapp-glyph.svg" alt="" width="24" height="24" />
                 <span>WhatsApp</span>

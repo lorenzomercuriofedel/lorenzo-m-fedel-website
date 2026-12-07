@@ -4,7 +4,7 @@
  * - preview / dev: disallow tutto (no indexing fino al deploy in prod)
  */
 
-const PROD_URL = 'https://emmeeffeservices.it';
+const PROD_URL = 'https://lorenzo-fedel.it';
 const isProd = process.env.VERCEL_ENV === 'production';
 
 const baseUrl =
