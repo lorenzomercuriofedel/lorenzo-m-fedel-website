@@ -9,7 +9,11 @@ export const metadata = {
 
 export default function LegalInformationPage() {
   return (
-    <LegalPage title="Informazioni legali" subtitle={`Attività: ${SITE_TITLE}`} showLegalLinks={false}>
+    <LegalPage
+      title="Informazioni legali"
+      subtitle={`Denominazione attività: ${SITE_TITLE} - Iscrizione alla Gestione Separata INPS`}
+      showLegalLinks={false}
+    >
       <dl>
         <dt>Titolare - Cognome, nome</dt>
         <dd>Mercurio Fedel, Lorenzo</dd>
