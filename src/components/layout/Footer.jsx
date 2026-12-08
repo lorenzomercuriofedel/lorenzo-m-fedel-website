@@ -7,7 +7,10 @@ export default async function Footer() {
   return (
     <div className={styles.band}>
       <footer className={styles.footer}>
-        <div><p>© 2026 Lorenzo Mercurio Fedel</p></div>
+        <div>
+          <p>© 2026 Lorenzo Mercurio Fedel</p>
+          <a href="tel:+393484605688">+39 348 460 5688</a>
+        </div>
         <p>P. IVA 02833120229</p>
         <div>
           <a href="/informazioni-legali">{t('legal')}</a>
