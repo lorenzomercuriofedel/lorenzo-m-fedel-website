@@ -27,5 +27,9 @@
     "skip": "Zum Inhalt springen",
     "professionalBackground": "Ehemaliger Softwareentwickler und IT-Berater",
     "weatherRole": "Betreuer des meteorologischen Observatoriums Meteo Altopiano di Piné"
+  },
+  "siteFooter": {
+    "legal": "Rechtliche Informationen",
+    "privacy": "Datenschutz und Cookies"
   }
 }

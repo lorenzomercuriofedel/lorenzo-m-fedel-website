@@ -27,5 +27,9 @@
     "skip": "Skip to content",
     "professionalBackground": "Former software developer and IT consultant",
     "weatherRole": "Curator of the Meteo Altopiano di Piné weather observatory"
+  },
+  "siteFooter": {
+    "legal": "Legal information",
+    "privacy": "Privacy and cookies"
   }
 }

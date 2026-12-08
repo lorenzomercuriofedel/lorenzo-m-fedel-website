@@ -27,5 +27,9 @@
     "skip": "Vai al contenuto",
     "professionalBackground": "Ex sviluppatore e consulente informatico",
     "weatherRole": "Curatore dell’osservatorio meteorologico ‘Meteo Altopiano di Piné’"
+  },
+  "siteFooter": {
+    "legal": "Informazioni legali",
+    "privacy": "Privacy e cookie"
   }
 }

@@ -11,6 +11,6 @@ export default function sitemap() {
       alternates: { languages },
     })),
     { url: `${SITE_URL}/privacy` },
-    { url: `${SITE_URL}/cookie` },
+    { url: `${SITE_URL}/informazioni-legali` },
   ];
 }
