@@ -9,14 +9,12 @@ export const metadata = {
 
 export default function LegalInformationPage() {
   return (
-    <LegalPage title="Informazioni legali">
+    <LegalPage title="Informazioni legali" subtitle={`Attività: ${SITE_TITLE}`} showLegalLinks={false}>
       <dl>
-        <dt>Titolare del sito</dt>
+        <dt>Titolare - Cognome, nome</dt>
         <dd>Mercurio Fedel, Lorenzo</dd>
-        <dt>Partita IVA</dt>
-        <dd>02833120229</dd>
-        <dt>Codice fiscale</dt>
-        <dd>MRCLNZ97P29L378M</dd>
+        <dt>Partita IVA e C.F.</dt>
+        <dd>02833120229 - MRCLNZ97P29L378M</dd>
         <dt>Indirizzo</dt>
         <dd>Via dello Stadio 7, 38042 Baselga di Piné (TN), Italia</dd>
         <dt>Email</dt>
