@@ -12,7 +12,7 @@ export default function LegalInformationPage() {
     <LegalPage title="Informazioni legali">
       <dl>
         <dt>Titolare del sito</dt>
-        <dd>{SITE_TITLE}</dd>
+        <dd>Mercurio Fedel, Lorenzo</dd>
         <dt>Partita IVA</dt>
         <dd>02833120229</dd>
         <dt>Codice fiscale</dt>
