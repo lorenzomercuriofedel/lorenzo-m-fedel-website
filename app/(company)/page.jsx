@@ -99,6 +99,12 @@ export default async function CompanyPage() {
             <p>{t('aboutCareerIntro')}</p>
             <p>{t.rich('aboutCareer', emphasis)}</p>
           </div>
+          <div className={`${styles.aboutGroup} ${styles.hobbies}`}>
+            <h3>{t('hobbiesTitle')}</h3>
+            <p>{t.rich('hobbiesMeteo', {
+              link: (name) => <a href="https://meteopine.it/">{name}</a>,
+            })}</p>
+          </div>
           <div className={styles.aboutGroup}>
             <h3>{t('aboutCareerTitle')}</h3>
             <p>{t.rich('aboutToday', emphasis)}</p>
@@ -108,12 +114,6 @@ export default async function CompanyPage() {
             <p>{t.rich('aboutGeospatial', emphasis)}</p>
             <p>{t.rich('aboutApproach', emphasis)}</p>
             <p>{t.rich('aboutFocus', emphasis)}</p>
-          </div>
-          <div className={styles.hobbies}>
-            <h3>{t('hobbiesTitle')}</h3>
-            <p>{t.rich('hobbiesMeteo', {
-              link: (name) => <a href="https://meteopine.it/">{name}</a>,
-            })}</p>
           </div>
         </section>
 

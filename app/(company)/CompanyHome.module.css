@@ -38,8 +38,7 @@
   margin-top: 12px;
 }
 
-.aboutGroup + .aboutGroup,
-.hobbies {
+.aboutGroup + .aboutGroup {
   margin-top: 28px;
 }
 
