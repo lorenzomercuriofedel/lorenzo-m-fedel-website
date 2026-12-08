@@ -1,3 +1,7 @@
+.middleName {
+  font-size: 0.85em;
+}
+
 .hero > :first-child {
   min-width: 0;
   container-type: inline-size;

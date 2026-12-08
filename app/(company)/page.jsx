@@ -60,7 +60,7 @@ export default async function CompanyPage() {
         <section className={`hero wrap ${styles.hero}`}>
           <div className="hero-copy">
             <p className="eyebrow">Baselga di Piné · Trentino</p>
-            <h1>Lorenzo Mercurio Fedel</h1>
+            <h1>Lorenzo <span className={styles.middleName}>Mercurio</span> Fedel</h1>
             <p className="intro">{t('professionalTitle')}</p>
           </div>
           <div className={`terrain ${styles.terrain}`}>
