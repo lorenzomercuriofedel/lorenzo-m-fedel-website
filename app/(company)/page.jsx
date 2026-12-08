@@ -9,16 +9,15 @@ const openGraphLocales = { it: 'it_IT', en: 'en_US', de: 'de_DE' };
 export async function generateMetadata() {
   const locale = await getLocale();
   const t = await getTranslations('company');
-  const title = `${SITE_TITLE} | ${t('seoTitle')}`;
   const description = t('seoDescription');
   const canonical = homeLanguages[locale];
 
   return {
-    title,
+    title: SITE_TITLE,
     description,
     alternates: { canonical, languages: homeLanguages },
     openGraph: {
-      title,
+      title: `${SITE_TITLE} | ${t('seoTitle')}`,
       description,
       siteName: SITE_TITLE,
       type: 'website',
@@ -63,8 +62,10 @@ export default async function CompanyPage() {
             <h1>Lorenzo <span className={styles.middleName}>Mercurio</span> Fedel</h1>
             <p className="intro">
               {t('professionalTitle')}<br />
-              {t('professionalBackground')}<br />
-              {t('weatherRole')}
+              <span className={styles.secondaryIntro}>
+                {t('professionalBackground')}<br />
+                {t('weatherRole')}
+              </span>
             </p>
           </div>
           <div className={`terrain ${styles.terrain}`}>
