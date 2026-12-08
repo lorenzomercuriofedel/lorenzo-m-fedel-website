@@ -69,25 +69,6 @@ export default async function CompanyPage() {
           </div>
         </section>
 
-        <section id="ambiti" className={`wrap ${styles.services}`} aria-labelledby="services-title">
-          <h2 id="services-title">{nav('services')}</h2>
-          <div className={styles.cards}>
-            <article className={styles.card}>
-              <h3>{t('realEstate')}</h3>
-              <p>{t('realEstateDetails')}</p>
-              <small>{t('noBrokerage')}</small>
-            </article>
-            <article className={styles.card}>
-              <h3>{t('geospatialData')}</h3>
-              <p>{t('geospatialDetails')}</p>
-            </article>
-            <article className={styles.card}>
-              <h3>{t('dataEntry')}</h3>
-              <p>{t('dataEntryDetails')}</p>
-            </article>
-          </div>
-        </section>
-
         <section id="chi-sono" className={`wrap ${styles.about}`} aria-labelledby="about-title">
           <h2 id="about-title">{t('aboutTitle')}</h2>
           <div className={styles.aboutGroup}>
@@ -112,7 +93,6 @@ export default async function CompanyPage() {
           <div className={styles.aboutGroup}>
             <h3>{t('aboutSkillsTitle')}</h3>
             <p>{t.rich('aboutGeospatial', emphasis)}</p>
-            <p>{t.rich('aboutApproach', emphasis)}</p>
             <p>{t.rich('aboutFocus', emphasis)}</p>
           </div>
         </section>

@@ -23,8 +23,7 @@
   clip-path: polygon(0 0, 72% 0, 36% 100%, 0 100%);
 }
 
-.about,
-.services {
+.about {
   padding-block: 0 clamp(40px, 6vw, 72px);
 }
 
@@ -45,35 +44,6 @@
 .hobbies a {
   color: var(--ink);
   text-decoration: underline;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.card {
-  padding: clamp(18px, 2.5vw, 30px);
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--ink);
-  background: #fff;
-}
-
-.card p,
-.card small {
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-.card p {
-  margin: 0;
-  font-size: 0.95rem;
-}
-
-.card small {
-  display: block;
-  margin-top: 12px;
 }
 
 .contact {
@@ -130,10 +100,6 @@
 }
 
 @media (max-width: 760px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
   .contactContent,
   .links {
     flex-direction: column;
