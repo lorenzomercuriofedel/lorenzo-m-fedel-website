@@ -1,0 +1,27 @@
+import { SITE_TITLE } from '@/src/utils/seo';
+import LegalPage from '@/src/components/legal/LegalPage';
+
+export const metadata = {
+  title: `Informazioni legali | ${SITE_TITLE}`,
+  description: 'Dati identificativi e recapiti del titolare del portfolio di Lorenzo Mercurio Fedel.',
+  alternates: { canonical: '/informazioni-legali' },
+};
+
+export default function LegalInformationPage() {
+  return (
+    <LegalPage title="Informazioni legali">
+      <dl>
+        <dt>Titolare del sito</dt>
+        <dd>{SITE_TITLE}</dd>
+        <dt>Partita IVA</dt>
+        <dd>02833120229</dd>
+        <dt>Codice fiscale</dt>
+        <dd>MRCLNZ97P29L378M</dd>
+        <dt>Indirizzo</dt>
+        <dd>Via dello Stadio 7, 38042 Baselga di Piné (TN), Italia</dd>
+        <dt>Email</dt>
+        <dd><a href="mailto:info@emmeeffeservices.it">info@emmeeffeservices.it</a></dd>
+      </dl>
+    </LegalPage>
+  );
+}
