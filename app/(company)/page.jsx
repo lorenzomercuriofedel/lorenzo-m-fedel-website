@@ -95,6 +95,10 @@ export default async function CompanyPage() {
             <p>{t.rich('aboutOrigins', emphasis)}</p>
           </div>
           <div className={styles.aboutGroup}>
+            <h3>{t('aboutItTitle')}</h3>
+            <p>{t('aboutCareerIntro')}</p>
+          </div>
+          <div className={styles.aboutGroup}>
             <h3>{t('aboutCareerTitle')}</h3>
             <p>{t.rich('aboutCareer', emphasis)}</p>
             <p>{t.rich('aboutToday', emphasis)}</p>
