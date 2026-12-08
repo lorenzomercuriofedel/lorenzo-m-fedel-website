@@ -1,6 +1,6 @@
 import { SITE_TITLE } from '@/src/utils/seo';
 import LegalPage from '@/src/components/legal/LegalPage';
-export const metadata = { title: `Privacy Policy | ${SITE_TITLE}`, alternates: { canonical: '/privacy' } };
+export const metadata = { title: `Privacy Policy | ${SITE_TITLE}`, description: 'Informativa di Lorenzo Mercurio Fedel sul trattamento dei dati personali, sui diritti degli interessati e sui contatti per la privacy.', alternates: { canonical: '/privacy' } };
 export default function PrivacyPage() {
   return <LegalPage title="Privacy Policy">
     <h2>1. Titolare e ambito</h2><p>Lorenzo Mercurio Fedel, Via dello Stadio 7, 38042 Baselga di Piné (TN), Italia, P. IVA 02833120229, C.F. MRCLNZ97P29L378M. Per questioni relative ai dati personali: info@emmeeffeservices.it. Questa informativa ai sensi degli artt. 13–14 del Regolamento (UE) 2016/679 (GDPR) riguarda lorenzo-fedel.it e si applica insieme al D.lgs. 196/2003 come modificato dal D.lgs. 101/2018.</p>
