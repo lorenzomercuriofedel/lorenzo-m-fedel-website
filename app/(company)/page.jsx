@@ -1,7 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import Footer from '@/src/components/layout/Footer';
 import Navbar from '@/src/components/layout/Navbar';
-import AnnouncementGallery from './AnnouncementGallery';
 import styles from './CompanyHome.module.css';
 
 export default async function CompanyPage() {
@@ -58,22 +57,6 @@ export default async function CompanyPage() {
               link: (name) => <a href="https://meteopine.it/">{name}</a>,
             })}</p>
           </div>
-        </section>
-
-        <section id="novita" className={`wrap ${styles.news}`} aria-labelledby="news-title">
-          <h2 id="news-title">{t('newsTitle')}</h2>
-          <article className={styles.newsArticle}>
-            <div>
-              <h3>{t('newsBazarTitle')}</h3>
-              <p>{t('newsBazarSearch')}</p>
-              <p>{t('newsBazarSpace')}</p>
-            </div>
-            <AnnouncementGallery
-              title={t('newsBazarTitle')}
-              enlargeLabel={t('newsBazarEnlarge')}
-              closeLabel={t('newsBazarClose')}
-            />
-          </article>
         </section>
 
         <section id="contatti" className={styles.contact} aria-label={nav('contacts')}>
