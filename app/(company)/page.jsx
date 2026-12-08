@@ -77,7 +77,6 @@ export default async function CompanyPage() {
         <section id="chi-sono" className={`wrap ${styles.about}`} aria-labelledby="about-title">
           <h2 id="about-title">{t('aboutTitle')}</h2>
           <div className={styles.aboutGroup}>
-            <h3>{t('aboutOriginsTitle')}</h3>
             <p>{t.rich('aboutOrigins', emphasis)}</p>
           </div>
           <div className={styles.aboutGroup}>
