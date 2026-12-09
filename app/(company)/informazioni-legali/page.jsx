@@ -12,7 +12,6 @@ export default function LegalInformationPage() {
     <LegalPage
       title="Informazioni legali"
       subtitle={`Denominazione attività: ${SITE_TITLE} - Iscrizione alla Gestione Separata INPS`}
-      showLegalLinks={false}
     >
       <dl>
         <dt>Titolare - Cognome, nome</dt>
@@ -23,6 +22,8 @@ export default function LegalInformationPage() {
         <dd>Via dello Stadio 7, 38042 Baselga di Piné (TN), Italia</dd>
         <dt>Email</dt>
         <dd><a href="mailto:lorenzocech@outlook.com">lorenzocech@outlook.com</a></dd>
+        <dt>PEC</dt>
+        <dd><a href="mailto:lorenzomercuriofedel@pec.it">lorenzomercuriofedel@pec.it</a></dd>
         <dt>Cellulare</dt>
         <dd><a href="tel:+393484605688">+39 348 460 5688</a></dd>
       </dl>
