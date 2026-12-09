@@ -43,9 +43,10 @@ export function HEAD() {
 export function GET(request) {
   const purpose = request.headers.get('sec-purpose') ?? request.headers.get('purpose') ?? '';
   const userAgent = request.headers.get('user-agent') ?? '';
+  const blobConfigured = process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN;
 
   if (process.env.VERCEL_ENV === 'production'
-      && process.env.BLOB_READ_WRITE_TOKEN
+      && blobConfigured
       && !/prefetch|prerender/i.test(purpose)
       && !/bot|crawler|spider|preview|whatsapp/i.test(userAgent)) {
     after(async () => {
