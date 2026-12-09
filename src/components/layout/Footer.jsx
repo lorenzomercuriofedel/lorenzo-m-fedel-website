@@ -9,7 +9,8 @@ export default async function Footer() {
       <footer className={styles.footer}>
         <div>
           <p>© 2026 Lorenzo Mercurio Fedel</p>
-          <a href="tel:+393484605688">+39 348 460 5688</a>
+          <p><a href="tel:+393484605688">+39 348 460 5688</a></p>
+          <p><a href="mailto:lorenzocech@outlook.com">lorenzocech@outlook.com</a></p>
         </div>
         <p>P. IVA 02833120229</p>
         <div>

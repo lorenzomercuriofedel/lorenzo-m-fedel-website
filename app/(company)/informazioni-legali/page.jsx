@@ -22,7 +22,7 @@ export default function LegalInformationPage() {
         <dt>Indirizzo</dt>
         <dd>Via dello Stadio 7, 38042 Baselga di Piné (TN), Italia</dd>
         <dt>Email</dt>
-        <dd><a href="mailto:info@emmeeffeservices.it">info@emmeeffeservices.it</a></dd>
+        <dd><a href="mailto:lorenzocech@outlook.com">lorenzocech@outlook.com</a></dd>
         <dt>Cellulare</dt>
         <dd><a href="tel:+393484605688">+39 348 460 5688</a></dd>
       </dl>
