@@ -83,8 +83,7 @@ export default async function CompanyPage() {
           </div>
           <div className={styles.aboutGroup}>
             <h3>{t('aboutItTitle')}</h3>
-            <p>{t('aboutCareerIntro')}</p>
-            <p>{t.rich('aboutCareer', emphasis)}</p>
+            <p>{t.rich('aboutCareerIntro', emphasis)}</p>
           </div>
           <div className={`${styles.aboutGroup} ${styles.hobbies}`}>
             <h3>{t('hobbiesTitle')}</h3>
@@ -94,11 +93,8 @@ export default async function CompanyPage() {
           </div>
           <div className={styles.aboutGroup}>
             <h3>{t('aboutCareerTitle')}</h3>
+            <p>{t.rich('aboutCareer', emphasis)}</p>
             <p>{t.rich('aboutToday', emphasis)}</p>
-          </div>
-          <div className={styles.aboutGroup}>
-            <h3>{t('aboutSkillsTitle')}</h3>
-            <p>{t.rich('aboutGeospatial', emphasis)}</p>
             <p>{t.rich('aboutFocus', emphasis)}</p>
           </div>
         </section>
