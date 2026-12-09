@@ -10,6 +10,7 @@
     "lighthouse:fast": "node scripts/lighthouse.mjs --no-build"
   },
   "dependencies": {
+    "@vercel/blob": "^2.9.0",
     "next": "^16.1.6",
     "next-intl": "^4.13.0",
     "react": "^19.2.0",
