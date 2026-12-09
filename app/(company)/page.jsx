@@ -44,7 +44,7 @@ export default async function CompanyPage() {
       name: SITE_TITLE,
       url: `${SITE_URL}/`,
       jobTitle: t('professionalTitle'),
-      description: t('seoDescription'),
+      description: `${t('seoDescription')} ${t('professionalTraining')}.`,
     },
   };
   const emphasis = { strong: (text) => <strong>{text}</strong> };
