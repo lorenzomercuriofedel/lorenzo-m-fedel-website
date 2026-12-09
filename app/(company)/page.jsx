@@ -62,6 +62,7 @@ export default async function CompanyPage() {
             <h1>Lorenzo <span className={styles.middleName}>Mercurio</span> Fedel</h1>
             <p className="intro">
               {t('professionalTitle')}<br />
+              {t('professionalTraining')}<br />
               <span className={styles.secondaryIntro}>
                 {t('professionalBackground')}<br />
                 {t('weatherRole')}
