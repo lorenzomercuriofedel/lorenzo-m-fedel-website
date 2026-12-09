@@ -43,6 +43,7 @@ export default async function CompanyPage() {
       '@id': `${SITE_URL}/#person`,
       name: SITE_TITLE,
       url: `${SITE_URL}/`,
+      jobTitle: t('professionalTitle'),
       description: t('seoDescription'),
     },
   };
